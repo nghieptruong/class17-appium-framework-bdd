@@ -47,3 +47,4 @@ testoutput/
 extentreport-output/
 test-output/
 logs/
+target/
